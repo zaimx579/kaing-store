@@ -43,7 +43,7 @@ footer{color:var(--sub);font-size:12px;padding:26px 0}
 <script>
 var D=null,cat="الكل",q="";
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-var APK="https://github.com/zaimx579/kaing-store/releases/download/apps-v1/kaing-store.apk";
+var APK="https://github.com/zaimx579/kaing-store/releases/download/apps-v2/30-kaing-store-2.0.apk";
 function foot(){return '<footer>تم التطوير بواسطة شركة ZAIM X تحت إشراف المهندس أحمد أشرف سعيد السعدني.</footer>'}
 function home(){
  var cs=["الكل"];D.apps.forEach(function(a){if(cs.indexOf(a.category)<0)cs.push(a.category)});
@@ -60,7 +60,7 @@ function detail(a){
  var sh=(a.screenshots&&a.screenshots.length)?'<h2>المعاينات</h2><div class="shots">'+a.screenshots.map(function(s){return '<img src="'+esc(s)+'" alt="">'}).join("")+'</div><div class="note">'+esc(D.previewNote||"")+'</div>':'';
  var h='<a class="back" href="#">‹ المتجر</a><div class="hd"><img class="ic big" src="'+a.icon+'" alt=""><div><div class="nm">'+esc(a.name)+'</div><div class="dev">'+esc(a.developer||"ZAIM X")+'</div>'+
  (a.apk?'<a class="get main" href="'+esc(a.apk)+'">تنزيل</a>':'<span class="get main off">قريبًا</span>')+'</div></div>'+
- '<div class="stats"><div class="st"><small>التقييم</small><span>لا يوجد بعد</span></div><div class="st"><small>الإصدار</small><span>'+esc(a.version||"—")+'</span></div><div class="st"><small>الحجم</small><span>'+esc(a.size||"—")+'</span></div><div class="st"><small>الفئة</small><span>'+esc(a.category)+'</span></div></div>'+
+ '<div class="stats"><div class="st"><small>التقييم</small><span>لا يوجد بعد</span></div><div class="st"><small>الإصدار</small><span>'+esc(a.version||"—")+'</span></div><div class="st"><small>الحجم</small><span dir="ltr">'+esc(a.size||"—")+'</span></div><div class="st"><small>الفئة</small><span>'+esc(a.category)+'</span></div></div>'+
  sh+'<h2>الوصف</h2><div class="desc">'+esc(a.description)+'</div><h2>المعلومات</h2><div class="info"><div><span>المطوّر</span><span>'+esc(a.developer||"ZAIM X")+'</span></div><div><span>النظام</span><span>'+esc(a.platform||"Android")+'</span></div><div><span>الحزمة</span><span dir="ltr">'+esc(a.pkg||"—")+'</span></div></div>'+foot();
  document.getElementById("app").innerHTML=h;window.scrollTo(0,0);
 }
