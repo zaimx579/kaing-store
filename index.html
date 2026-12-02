@@ -1,70 +1,100 @@
 <!doctype html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>متجر الكينج | KAING STORE</title>
-<meta name="description" content="متجر الكينج KAING STORE: متجر تطبيقات أندرويد عربي. تطبيقات وألعاب من تطوير شركة ZAIM X تحت إشراف المهندس أحمد أشرف سعيد السعدني.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>King Store | متجر الكينج</title>
+<meta name="description" content="King Store متجر الكينج للتطبيقات والألعاب. تطبيقات وألعاب أندرويد من تطوير شركة ZAIM X تحت إشراف المهندس أحمد أشرف سعيد السعدني.">
 <link rel="canonical" href="https://zaimx579.github.io/kaing-store/">
-<meta property="og:title" content="متجر الكينج | KAING STORE"><meta property="og:type" content="website"><meta property="og:url" content="https://zaimx579.github.io/kaing-store/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"متجر الكينج KAING STORE","url":"https://zaimx579.github.io/kaing-store/","publisher":{"@type":"Organization","name":"ZAIM X","url":"https://zaimx579.github.io/"}}</script>
+<meta property="og:title" content="King Store | متجر الكينج"><meta property="og:type" content="website"><meta property="og:url" content="https://zaimx579.github.io/kaing-store/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"King Store متجر الكينج","url":"https://zaimx579.github.io/kaing-store/","publisher":{"@type":"Organization","name":"ZAIM X","url":"https://zaimx579.github.io/"}}</script>
 <style>
-:root{--bg:#0b0b0f;--card:#16161d;--gold:#d4af37;--txt:#f2f2f2;--sub:#9a9aa6;--line:#26262e}
+:root{--bg:#050507;--card:#14141a;--gold:#d4af37;--gold2:#f3d77a;--txt:#f2f2f2;--sub:#9a9aa6;--line:#23232b;--blue:#0a84ff}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--bg);color:var(--txt);font-family:"Noto Sans Arabic",-apple-system,Tahoma,Arial,sans-serif}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:760px;margin:auto;padding:0 18px 50px}
-header{padding:34px 0 6px}
-h1{margin:0;font-size:34px;font-weight:800}h1 b{color:var(--gold)}
-.en{font-size:13px;color:var(--sub);letter-spacing:4px;margin-top:2px}
-input{width:100%;margin:18px 0 12px;padding:12px 16px;border:0;border-radius:12px;background:var(--card);color:var(--txt);font-size:16px;font-family:inherit}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
-.chip{flex:none;background:var(--card);color:var(--txt);border:0;border-radius:20px;padding:8px 16px;font-family:inherit;font-weight:700;font-size:14px}
-.chip.on{background:var(--gold);color:#000}
-h2{font-size:22px;margin:26px 0 6px}
-.row{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
-.ic{width:64px;height:64px;border-radius:15px;flex:none;box-shadow:0 0 0 1px #ffffff14}
-.ic.big{width:112px;height:112px;border-radius:26px}
-.mid{flex:1;min-width:0}.nm{font-weight:700;font-size:16px}.tg{color:var(--sub);font-size:13px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.get{flex:none;background:#26262e;color:var(--gold);font-weight:800;font-size:14px;padding:7px 20px;border-radius:18px;border:0;font-family:inherit}
-.get.off{color:var(--sub)}
-.get.main{background:var(--gold);color:#000;padding:10px 34px;font-size:16px}
-.get.main.off{background:#26262e;color:var(--sub)}
-.back{color:var(--gold);font-weight:700;display:inline-block;padding:20px 0 8px;cursor:pointer}
-.hd{display:flex;gap:18px;align-items:center}
-.hd .nm{font-size:24px}.dev{color:var(--gold);font-size:14px;margin:3px 0 12px}
-.stats{display:flex;margin:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}
-.st{flex:1;text-align:center;border-left:1px solid var(--line);padding:0 4px}.st:last-child{border:0}
-.st small{display:block;color:var(--sub);font-size:11px;margin-bottom:4px}.st span{font-weight:700;font-size:15px}
-.shots{display:flex;gap:10px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}.shots img{height:360px;border-radius:18px;flex:none;box-shadow:0 0 0 1px #ffffff14}
-.note{color:var(--sub);font-size:11px;margin-top:2px}
-.desc{line-height:2;color:#d6d6de;font-size:15px}
-.info div{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid var(--line);font-size:14px}.info span:first-child{color:var(--sub)}
-footer{color:var(--sub);font-size:12px;padding:26px 0}
-</style></head><body><div class="wrap" id="app"></div>
+#app{max-width:520px;margin:auto;padding:0 16px 96px;min-height:100vh}
+.splash{position:fixed;inset:0;z-index:50;background:radial-gradient(120% 70% at 85% 10%,#3a2a08 0,#050507 55%),#050507;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .5s;text-align:center;padding:24px}
+.splash.hide{opacity:0;pointer-events:none}
+.sp-logo{width:150px;height:150px;border-radius:36px;background:linear-gradient(145deg,#1d1608,#050507);box-shadow:0 0 0 2px #d4af3766,0 0 60px #d4af3744;display:flex;align-items:center;justify-content:center}
+.splash h1{font-size:38px;margin:22px 0 4px}.splash p{color:#cfcfd6;margin:0;font-size:16px}
+.sp-foot{position:absolute;bottom:34px;color:#bbb;font-size:13px;line-height:1.9}.sp-foot b{color:var(--gold)}
+.top{display:flex;align-items:center;justify-content:space-between;padding:16px 0 4px}
+.circ{width:34px;height:34px;border-radius:17px;background:#23232b;display:flex;align-items:center;justify-content:center;font-size:16px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:20px}
+h1.big{font-size:32px;margin:14px 0 0;font-weight:800}.subt{color:var(--sub);margin:2px 0 14px;font-size:14px}
+.banner{height:150px;border-radius:22px;background:linear-gradient(120deg,#4a3508,#0b0b0f 55%,#2a1f05);box-shadow:0 0 0 1px #d4af3766 inset;display:flex;align-items:center;gap:14px;padding:0 22px;justify-content:center}
+.banner .t b{font-size:26px;display:block}.banner .t span{color:#ddd;font-size:14px}
+.dots{display:flex;gap:6px;justify-content:center;margin:10px 0}.dots i{width:6px;height:6px;border-radius:3px;background:#444}.dots i:first-child{background:#ddd}
+.sec{display:flex;justify-content:space-between;align-items:baseline;margin:20px 0 10px}.sec h2{margin:0;font-size:22px}.sec a{color:var(--blue);font-size:13px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cat{aspect-ratio:1/1.05;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:12px;font-weight:700;text-align:center;border:1px solid #ffffff18;padding:4px;cursor:pointer}
+.cat .e{font-size:28px}
+.row{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:16px;padding:10px 12px;margin-bottom:8px}
+.ic{width:60px;height:60px;border-radius:14px;flex:none;box-shadow:0 0 0 1px #ffffff14}
+.ic.big{width:104px;height:104px;border-radius:24px}
+.mid{flex:1;min-width:0}.nm{font-weight:700;font-size:16px}.tg{color:var(--sub);font-size:13px;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mt{color:var(--sub);font-size:12px;margin-top:3px}
+.pill{flex:none;background:var(--blue);color:#fff;font-weight:700;font-size:14px;padding:7px 18px;border-radius:18px;border:0;font-family:inherit;display:inline-block}
+.pill.off{background:#2a2a33;color:var(--sub)}.pill.lg{padding:9px 34px;font-size:16px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#0b0b10f2;border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px 0 calc(8px + env(safe-area-inset-bottom));backdrop-filter:blur(10px);z-index:20}
+nav div{width:100%;max-width:520px;display:flex}nav a{flex:1;text-align:center;font-size:11px;color:var(--sub);padding:4px 0}nav a b{display:block;font-size:22px;font-weight:400}nav a.on{color:var(--blue)}
+.dhead{display:flex;justify-content:space-between;color:var(--blue);padding:16px 0 6px;font-size:16px}
+.dtop{display:flex;gap:16px;align-items:center;margin:8px 0 6px}.dtop .nm{font-size:26px}
+.stats{display:flex;margin:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0}
+.st{flex:1;text-align:center;border-left:1px solid var(--line)}.st:last-child{border:0}.st small{display:block;color:var(--sub);font-size:11px;margin-bottom:4px}.st span{font-weight:700;font-size:16px}
+.shots{display:flex;gap:10px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:none}.shots img{height:340px;border-radius:18px;flex:none;box-shadow:0 0 0 1px #ffffff14}
+.note{color:var(--sub);font-size:11px}.desc{line-height:2;color:#d6d6de;font-size:15px}
+input.s{width:100%;margin:14px 0;padding:12px 16px;border:0;border-radius:12px;background:var(--card);color:var(--txt);font-size:16px;font-family:inherit}
+footer{color:var(--sub);font-size:12px;padding:22px 0;text-align:center;line-height:1.9}
+.empty{color:var(--sub);text-align:center;padding:40px 0}
+</style></head><body>
+<div class="splash" id="sp"><div class="sp-logo" id="splogo"></div><h1>King Store</h1><p>متجر الكينج للتطبيقات والألعاب</p><div class="sp-foot">تم التطوير بواسطة شركة <b>ZAIM X</b><br>تحت إشراف المهندس أحمد أشرف سعيد السعدني</div></div>
+<div id="app"></div>
+<nav><div id="nav"></div></nav>
 <script>
-var D=null,cat="الكل",q="";
+var D=null,tab="home",q="";
+var CAT={ai:"الذكاء الاصطناعي",ghost:"الأدوات",tasks:"الأدوات",waqti:"الأدوات",kangb:"الأدوات",novacity:"الألعاب",hakim:"الألعاب",zombie:"الألعاب",deeni:"التطبيقات",music:"التطبيقات",azem:"التطبيقات"};
+var TILES=[["الأدوات","🛠","#2a2a30"],["الألعاب","🎮","#2a1f4a"],["الذكاء الاصطناعي","AI","#4a1a3a"],["التطبيقات","A","#10283f"]];
+var STORE="https://github.com/zaimx579/kaing-store/releases/download/apps-v2/30-kaing-store-2.0.apk";
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-var APK="https://github.com/zaimx579/kaing-store/releases/download/apps-v2/30-kaing-store-2.0.apk";
-function foot(){return '<footer>تم التطوير بواسطة شركة ZAIM X تحت إشراف المهندس أحمد أشرف سعيد السعدني.</footer>'}
+var LOGO='<svg viewBox="0 0 100 100" width="__W__" height="__W__"><defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7e08a"/><stop offset="1" stop-color="#b8891f"/></linearGradient></defs><path d="M18 40l12 12 10-24 10 22 10-22 10 24 12-12-6 24H24z" fill="url(#gg)"/><circle cx="18" cy="38" r="4" fill="#f3d77a"/><circle cx="50" cy="22" r="4" fill="#f3d77a"/><circle cx="82" cy="38" r="4" fill="#f3d77a"/><path d="M34 70h8v8h-8zM38 70h10v-8l22-16h-12l-12 10v-8h-8z" fill="none"/><text x="50" y="92" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="42" fill="url(#gg)">K</text></svg>';
+function logo(w){return LOGO.replace(/__W__/g,w)}
+document.getElementById("splogo").innerHTML=logo(110);
+setTimeout(function(){document.getElementById("sp").classList.add("hide")},1500);
+function catOf(a){return CAT[a.id]||"التطبيقات"}
+function foot(){return '<footer>تم التطوير بواسطة شركة ZAIM X<br>تحت إشراف المهندس أحمد أشرف سعيد السعدني</footer>'}
+function rowH(a){return '<a class="row" href="#'+a.id+'"><img class="ic" src="'+a.icon+'" alt=""><div class="mid"><div class="nm">'+esc(a.name)+'</div><div class="tg">'+esc(a.tagline)+'</div><div class="mt">جديد'+(a.size?' · <span dir="ltr">'+esc(a.size)+'</span>':'')+'</div></div><span class="pill'+(a.apk?'':' off')+'">'+(a.apk?'تحميل':'قريبًا')+'</span></a>'}
+function navH(){var t=[["search","🔍","بحث"],["updates","⬇️","التحديثات"],["apps","🧱","التطبيقات"],["games","🎮","الألعاب"],["home","🏠","الرئيسية"]];
+ document.getElementById("nav").innerHTML=t.map(function(x){return '<a href="#t-'+x[0]+'" class="'+(tab==x[0]?'on':'')+'"><b>'+x[1]+'</b>'+x[2]+'</a>'}).join("")}
+function list(arr){return arr.length?arr.map(rowH).join(""):'<div class="empty">لا توجد تطبيقات هنا بعد</div>'}
 function home(){
- var cs=["الكل"];D.apps.forEach(function(a){if(cs.indexOf(a.category)<0)cs.push(a.category)});
- var list=D.apps.filter(function(a){return(cat=="الكل"||a.category==cat)&&(!q||(a.name+a.tagline+a.description).toLowerCase().indexOf(q.toLowerCase())>=0)});
- var h='<header><h1>متجر <b>الكينج</b></h1><div class="en">KAING STORE</div></header>'+
- '<a class="get main" style="display:inline-block;margin-top:10px" href="'+APK+'">تحميل تطبيق المتجر للأندرويد</a>'+
- '<input id="q" placeholder="ابحث في المتجر" value="'+esc(q)+'"><div class="chips">'+cs.map(function(c){return '<button class="chip'+(c==cat?' on':'')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join("")+'</div><h2>التطبيقات</h2>'+
- list.map(function(a){return '<a class="row" href="#'+a.id+'"><img class="ic" src="'+a.icon+'" alt=""><div class="mid"><div class="nm">'+esc(a.name)+'</div><div class="tg">'+esc(a.tagline)+'</div></div><span class="get'+(a.apk?'':' off')+'">'+(a.apk?'تنزيل':'قريبًا')+'</span></a>'}).join("")+foot();
+ var h='<div class="top"><div class="circ">👤</div><div class="brand">'+logo(32)+'King Store</div><div class="circ">🔔</div></div>'+
+ '<h1 class="big">اكتشف</h1><div class="subt">أفضل التطبيقات والألعاب لك</div>'+
+ '<div class="banner">'+logo(90)+'<div class="t"><b>King Store</b><span>متجر الكينج</span><br><span>للتطبيقات والألعاب</span></div></div><div class="dots"><i></i><i></i><i></i></div>'+
+ '<div class="sec"><h2>التصنيفات</h2><a href="#t-apps">عرض الكل</a></div><div class="cats">'+TILES.map(function(t){return '<a class="cat" href="#c-'+encodeURIComponent(t[0])+'" style="background:'+t[2]+'"><span class="e">'+t[1]+'</span>'+t[0]+'</a>'}).join("")+'</div>'+
+ '<div class="sec"><h2>موصى به لك</h2><a href="#t-apps">عرض الكل</a></div>'+list(D.apps)+
+ '<a class="pill lg" style="display:block;text-align:center;margin-top:14px" href="'+STORE+'">تحميل تطبيق King Store للأندرويد</a>'+foot();
+ return h}
+function page(){
+ var h="";
+ if(tab=="home")h=home();
+ else if(tab=="search"){var r=q?D.apps.filter(function(a){return(a.name+a.tagline+a.description).toLowerCase().indexOf(q.toLowerCase())>=0}):[];h='<h1 class="big" style="margin-top:22px">بحث</h1><input class="s" id="q" placeholder="ابحث عن تطبيق أو لعبة" value="'+esc(q)+'">'+(q?list(r):'<div class="empty">اكتب اسم التطبيق</div>')}
+ else if(tab=="updates")h='<h1 class="big" style="margin-top:22px">التحديثات</h1><div class="empty">لا توجد تحديثات الآن</div>';
+ else if(tab=="apps")h='<h1 class="big" style="margin-top:22px">التطبيقات</h1>'+list(D.apps.filter(function(a){return catOf(a)!="الألعاب"}));
+ else if(tab=="games")h='<h1 class="big" style="margin-top:22px">الألعاب</h1>'+list(D.apps.filter(function(a){return catOf(a)=="الألعاب"}));
+ else if(tab.indexOf("c-")==0){var c=decodeURIComponent(tab.slice(2));h='<h1 class="big" style="margin-top:22px">'+esc(c)+'</h1>'+list(D.apps.filter(function(a){return catOf(a)==c}))}
  document.getElementById("app").innerHTML=h;
- var i=document.getElementById("q");i.oninput=function(e){q=e.target.value;var p=i.selectionStart;home();var n=document.getElementById("q");n.focus();n.setSelectionRange(p,p)};
- [].forEach.call(document.querySelectorAll(".chip"),function(b){b.onclick=function(){cat=b.getAttribute("data-c");home()}});
+ var i=document.getElementById("q");if(i){i.oninput=function(e){q=e.target.value;var p=i.selectionStart;page();var n=document.getElementById("q");n.focus();n.setSelectionRange(p,p)}}
 }
 function detail(a){
- var sh=(a.screenshots&&a.screenshots.length)?'<h2>المعاينات</h2><div class="shots">'+a.screenshots.map(function(s){return '<img src="'+esc(s)+'" alt="">'}).join("")+'</div><div class="note">'+esc(D.previewNote||"")+'</div>':'';
- var h='<a class="back" href="#">‹ المتجر</a><div class="hd"><img class="ic big" src="'+a.icon+'" alt=""><div><div class="nm">'+esc(a.name)+'</div><div class="dev">'+esc(a.developer||"ZAIM X")+'</div>'+
- (a.apk?'<a class="get main" href="'+esc(a.apk)+'">تنزيل</a>':'<span class="get main off">قريبًا</span>')+'</div></div>'+
- '<div class="stats"><div class="st"><small>التقييم</small><span>لا يوجد بعد</span></div><div class="st"><small>الإصدار</small><span>'+esc(a.version||"—")+'</span></div><div class="st"><small>الحجم</small><span dir="ltr">'+esc(a.size||"—")+'</span></div><div class="st"><small>الفئة</small><span>'+esc(a.category)+'</span></div></div>'+
- sh+'<h2>الوصف</h2><div class="desc">'+esc(a.description)+'</div><h2>المعلومات</h2><div class="info"><div><span>المطوّر</span><span>'+esc(a.developer||"ZAIM X")+'</span></div><div><span>النظام</span><span>'+esc(a.platform||"Android")+'</span></div><div><span>الحزمة</span><span dir="ltr">'+esc(a.pkg||"—")+'</span></div></div>'+foot();
- document.getElementById("app").innerHTML=h;window.scrollTo(0,0);
-}
-function route(){if(!D)return;var id=location.hash.slice(1);var a=D.apps.filter(function(x){return x.id==id})[0];a?detail(a):home()}
+ var sh=(a.screenshots&&a.screenshots.length)?'<div class="shots">'+a.screenshots.map(function(s){return '<img src="'+esc(s)+'" alt="">'}).join("")+'</div><div class="note">'+esc(D.previewNote||"")+'</div>':'';
+ var h='<div class="dhead"><a href="javascript:history.back()">‹ رجوع</a><a href="javascript:void(0)" onclick="navigator.share&&navigator.share({title:\''+esc(a.name)+'\',url:location.href})">⬆</a></div>'+
+ '<div class="dtop"><div class="mid"><div class="nm">'+esc(a.name)+'</div><div class="tg" style="white-space:normal">'+esc(a.tagline)+'</div><div style="margin-top:12px">'+(a.apk?'<a class="pill lg" href="'+esc(a.apk)+'">تحميل</a>':'<span class="pill lg off">قريبًا</span>')+'</div></div><img class="ic big" src="'+a.icon+'" alt=""></div>'+
+ '<div class="stats"><div class="st"><small>الحجم</small><span dir="ltr">'+esc(a.size||"—")+'</span></div><div class="st"><small>الإصدار</small><span>'+esc(a.version||"—")+'</span></div><div class="st"><small>التقييم</small><span>جديد</span></div></div>'+
+ sh+'<div class="sec"><h2>حول التطبيق</h2></div><div class="desc">'+esc(a.description)+'</div><div class="sec"><h2>المعلومات</h2></div><div class="desc" style="font-size:14px">المطوّر: '+esc(a.developer||"ZAIM X")+'<br>التصنيف: '+esc(catOf(a))+'<br>النظام: '+esc(a.platform||"Android")+'<br>الحزمة: <span dir="ltr">'+esc(a.pkg||"—")+'</span></div>'+foot();
+ document.getElementById("app").innerHTML=h;window.scrollTo(0,0)}
+function route(){if(!D)return;var id=location.hash.slice(1);
+ var a=D.apps.filter(function(x){return x.id==id})[0];
+ if(a){tab="";navH();detail(a);return}
+ tab=id.indexOf("t-")==0?id.slice(2):(id.indexOf("c-")==0?id:"home");navH();page();window.scrollTo(0,0)}
 window.onhashchange=route;
 fetch("catalog.json?"+Date.now()).then(function(r){return r.json()}).then(function(j){D=j;route()});
 </script></body></html>
