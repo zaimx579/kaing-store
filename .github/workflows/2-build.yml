@@ -1,0 +1,43 @@
+name: build-win7-32bit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'win7/*kangb-win7-src.tar.gz'
+      - '.github/workflows/build.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y nsis
+      - name: Unpack source
+        run: |
+          mkdir work
+          tar -xzf win7/*kangb-win7-src.tar.gz -C work
+      - name: Package Electron 22 (last Windows 7 version), 32-bit
+        working-directory: work
+        run: |
+          npm init -y
+          npm install @electron/packager@20 resedit@3
+          npx electron-packager app "KANG B" --platform=win32 --arch=ia32 --electron-version=22.3.27 --out=dist --overwrite --asar --prune=false
+          node patch-icon.cjs "dist/KANG B-win32-ia32/KANG B.exe" "dist/KANG B-win32-ia32/KANG B.exe.new" app/build/icon.ico
+          mv "dist/KANG B-win32-ia32/KANG B.exe.new" "dist/KANG B-win32-ia32/KANG B.exe"
+      - name: Build installer
+        working-directory: work
+        run: makensis -V2 installer.nsi
+      - name: Publish to release desktop-v1
+        working-directory: work
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls -la KANG-B-Win7-32bit-Setup.exe
+          gh release upload desktop-v1 KANG-B-Win7-32bit-Setup.exe --clobber --repo "$GITHUB_REPOSITORY"
